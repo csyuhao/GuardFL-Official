@@ -1,0 +1,16 @@
+
+*.pyc
+*.pt
+*.csv
+*.pkl
+
+data
+checkpoint
+logging
+wandb
+.idea/*
+
+saved_datasets/*.py
+
+preprocess/reddit/.dataset/*
+preprocess/sentiment-140/.vector_cache/*
